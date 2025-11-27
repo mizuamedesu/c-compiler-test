@@ -19,7 +19,7 @@
 #define MAX_FUNCS 100
 #define MAX_PARAMS 20
 #define MAX_SOURCE 131072
-#define MAX_ARRAY_SIZE 100000
+#define MAX_ARRAY_SIZE 5000000
 
 /* ========== トークン定義 ========== */
 typedef enum {
